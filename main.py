@@ -6,7 +6,7 @@ import musiclibrary
 import google.generativeai as genai
 
 # ---------- GEMINI SETUP ----------
-genai.configure(api_key="AIzaSyC47gKgmjaaPAMaBcL1g-IUja-bU7OMBbw")  # Replace with your Gemini API key
+genai.configure(api_key="YOUR API KEY")  # Replace with your Gemini API key
 
 # Initialize speech recognizer
 r = sr.Recognizer()
@@ -80,3 +80,4 @@ if __name__=="__main__":
                     processcommand(command)
         except Exception as e:
             print(f"Error: {e}")
+
