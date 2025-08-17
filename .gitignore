@@ -1,0 +1,36 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Logs and output
+*.log
+
+# Audio files (if you record anything temporarily)
+*.wav
+*.mp3
+
+# API keys or configs
+config.json
+.env
+apikey.txt
+
+# Optional: if you plan to save conversations
+history.json
